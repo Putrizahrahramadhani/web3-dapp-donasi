@@ -1,0 +1,93 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  background: linear-gradient(135deg, #ffe6f2, #ffffff);
+}
+
+/* CONTAINER UTAMA */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* JUDUL */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #d4467f;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  border: 2px solid #f5a6d7;
+  padding: 20px;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(245, 166, 215, 0.25);
+}
+
+/* BUTTON */
+button {
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #ff5fa2, #ff8acb);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255, 95, 162, 0.4);
+}
+
+/* FORM DONASI */
+.donate-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.donate-form input {
+  padding: 10px 14px;
+  flex: 1;
+  border-radius: 12px;
+  border: 2px solid #f5a6d7;
+  outline: none;
+}
+
+.donate-form input:focus {
+  border-color: #ff5fa2;
+}
+
+/* LIST DONASI */
+.donation-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #f5c2de;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .donate-form {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card form button {
+    margin-top: 16px;
+  }
+
+
+  button {
+    width: 100%;
+  }
+}
