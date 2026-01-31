@@ -1,3 +1,9 @@
+Nama       : Putri Zahraa Ramadhani
+NIM        : 241111049
+Mata Kuliah: Pemrograman Web
+Kelas      : Informatika B
+Ujian Akhir Semester – Full-Stack Blockchain Web Application
+
 # DApp Donasi Blokchain – Pengembangan Full-Stack Web dengan Integrasi Blockchain
 Project ini dibuat untuk memenuhi tugas Ujian Akhir Semester (UAS) mata kuliah Pemrograman Web.  
 Aplikasi berupa DApp Donasi yang mengintegrasikan Frontend React, Backend Express, Database Supabase, dan Smart Contract Solidity pada jaringan Ethereum Sepolia Testnet.
@@ -21,6 +27,7 @@ Aplikasi dikembangkan dengan pendekatan full-stack, responsif, dan  penanganan e
 ### Backend
 - Node.js
 - Express.js
+- REST API
 - Supabase (PostgreSQL)
 
 ### Blockchain
@@ -69,9 +76,9 @@ Smart contract dideploy di jaringan Ethereum Sepolia Testnet.
 ## Langkah Instalasi & Cara Menjalankan Aplikasi
 
 ### 1. Clone Repository
-```bash
-git clone https://github.com/username/web3-dapp-uas.git
-cd web3-dapp-uas
+- ```bash
+- git clone https://github.com/username/web3-dapp-uas.git
+- cd web3-dapp-uas
 
 ### 2. Menjalankan Backend
 cd backend
@@ -121,8 +128,16 @@ Backend: dijalankan secara lokal menggunakan Node.js
 Frontend: dijalankan menggunakan npm start dan deploy di Vercel
 Smart contract diuji pada jaringan Sepolia Testnet
 
-## Author
-Putri Zahraa Ramadhani
-Mata Kuliah: Pemrograman Web
-Kelas: Informatika B
-Ujian Akhir Semester – Full-Stack Blockchain Web Application
+## Screenshot Tampilan
+
+### Halaman Utama Menampilkan Connect Wallet & List Donasi dekstop
+[Home](screenshots/home-dekstop.png)
+
+### Halaman Utama Menampilkan Connect Wallet & List Donasi mobile
+[Home](screenshots/home-mobile.png)
+
+### Menampilkan addres dan saldo wallet, form donasi & List Donasi dekstop
+[Connect](screenshots/connectwallet-dekstop.png)
+
+### Menampilkan addres dan saldo wallet, form donasi & List Donasi mobile
+[Connect](screenshots/connectwallet-mobile.png)
